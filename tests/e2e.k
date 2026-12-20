@@ -20,5 +20,9 @@ fn main() {
     // 03: zero preserves "0"
     var z: u8[>..] = [];
     assert(num_base::convert_base("-0", 10, 16, z) == 0 && z[..] == "0");
+
+    // 04: non-alphanumeric symbol rejected & ok diagnostic
+    assert(num_base::convert_base("1!", 10, 16, bad) == 2);
+    assert(num_base::base_diagnostic(0) == "ok");
     print("E2E OK");
 }
