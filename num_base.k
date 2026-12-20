@@ -1,6 +1,6 @@
 namespace num_base;
 import std;
-import .internal.core;
+import .internal.num_base_core;
 
 struct BaseSpec {
     from_base: i64 = 10,
@@ -28,13 +28,13 @@ fn convert_base(src: const u8[:], from_base: i64, to_base: i64, out: u8[>..]&) -
     var acc: i64 = 0;
     let lim: i64 = 1000000000000000;
     while i < src.len {
-        let d = core::digit_val(src[i]);
+        let d = num_base_core::digit_val(src[i]);
         if d < 0 || d >= from_base { return 2; }
         if acc > (lim - d) / from_base { return 2; }
         acc = acc * from_base + d;
         i += 1;
     }
     if neg { acc = -acc; }
-    core::format_radix(acc, to_base, out);
+    num_base_core::format_radix(acc, to_base, out);
     return 0;
 }

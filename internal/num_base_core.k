@@ -1,4 +1,4 @@
-namespace core;
+namespace num_base_core;
 import std;
 
 fn digit_val(b: u8) -> i64 {
