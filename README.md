@@ -1,6 +1,6 @@
 # k-num-base
 
-K0174 · 任意进制转换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0174 · 任意进制转换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 2..36 任意进制有符号整数转换器，解析大小写字母数字输入并输出规范大写目标进制串，往返转换完全可逆。
 
@@ -11,7 +11,7 @@ K0174 · 任意进制转换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import num_base;`：
 
 ```sh
-k add kense-labs/k-num-base --version "^0.1.0"
+k add kense-labs/k-num-base --version "^0.1.1"
 k lock
 k audit
 ```
