@@ -7,13 +7,13 @@ struct BaseSpec {
     to_base:   i64 = 16,
 }
 
-fn base_diagnostic(rc: i64) -> const u8[:] {
+inline fn base_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "radix must be in 2..36"; }
     return "invalid digit or overflow for source radix";
 }
 
-fn convert_base(src: const u8[:], from_base: i64, to_base: i64, out: u8[>..]&) -> i64 {
+inline fn convert_base(src: const u8[:], from_base: i64, to_base: i64, out: u8[>..]&) -> i64 {
     if from_base < 2 || from_base > 36 || to_base < 2 || to_base > 36 {
         return 1;
     }
