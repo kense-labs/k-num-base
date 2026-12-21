@@ -3,8 +3,13 @@
 建议导入名为 `num_base`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-convert_base(input, options) -> Result
-base_diagnostic(error) -> Diagnostic
+convert_base(src: const u8[:], from_base: i64, to_base: i64, out: u8[>..]&) -> i64
+parse_base(src: const u8[:], radix: i64, out: i64&) -> i64
+format_base(val: i64, radix: i64, out: u8[>..]&) -> i64
+format_base_lower(val: i64, radix: i64, out: u8[>..]&) -> i64
+is_valid_in_base(src: const u8[:], radix: i64) -> bool
+digit_count(val: i64, radix: i64) -> i64
+base_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |

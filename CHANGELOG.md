@@ -2,6 +2,12 @@
 
 All notable changes to `k-num-base` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `parse_base`, `format_base`, `format_base_lower`, `is_valid_in_base`, and `digit_count` to `num_base`.
+- Expanded `tests/e2e.k` and `verification/model.k` to cover all new radix operations.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification
