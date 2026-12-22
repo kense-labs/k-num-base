@@ -4,5 +4,12 @@
   "mutant": [
     "if from_base < 2 || from_base > 36 || to_base < 2 || to_base > 36",
     "if from_base < 2 || from_base > 16 || to_base < 2 || to_base > 36"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 40,
+    "prefix": 39,
+    "previousFull": 25,
+    "previousSource": "b0c15cd7c1cfd83e21f2dc44754d9ca464153de7",
+    "preservedRowsSha256": "ba16d5d65e06065e46ac487146b09ef091d829283b800d7fd0766ac9bdcddede"
+  }
 }
