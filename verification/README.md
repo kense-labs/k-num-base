@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `b0c15cd7c1cfd83e21f2dc44754d9ca464153de7`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `561def73519fe86508c92d1d22d2b24369d68a64`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为2..36 任意进制有符号整数转换器，解析大小写字母数字输入并输出规范大写目标进制串，往返转换完全可逆。
-- [独立判据及枚举](model.k) 生成 25 个观察值，期望为真的有 9 个，为假的有 16 个。
+- [独立判据及枚举](model.k) 生成 40 个观察值，期望为真的有 24 个，为假的有 16 个。
 - 输入边界为源/目标进制 {1,2,10,16,36,37} 与正负及非法数字串组合，核对进制范围校验与往返可逆性。
-- 契约文件 SHA-256 为 `daeade045daec9e991718a0c130a8d53490a9424200030432cef89535b4eba6b`。
+- 契约文件 SHA-256 为 `ec1d6bcdca630e79a8c206ce59a448c6a0db1f584aa6dd3c0d1481186230889e`。
 
 ## 结果
 
 ```text
-states: 49 generated, 25 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=24 Evaluate=24
+states: 79 generated, 40 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=39 Evaluate=39
 VERDICT: PASS
-states: 51 generated, 26 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=25 Evaluate=25
+states: 81 generated, 41 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=40 Evaluate=40
 VERDICT: PASS
 ```
 
